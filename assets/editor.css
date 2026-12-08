@@ -1,0 +1,7 @@
+/* Locations for Posts: preview unlinked Post Terms as plain text in the editor. */
+.wp-block-post-terms.lfp-terms-unlinked a {
+	color: inherit;
+	text-decoration: none;
+	pointer-events: none;
+	cursor: default;
+}
